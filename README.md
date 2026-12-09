@@ -54,11 +54,11 @@ all in one simple app. Text recognition, translation and handwriting run **on th
 ## Video
 
 <p align="center">
-  <a href="assets/rt-notes-promo.mp4">
+  <a href="https://brijeshch8482.github.io/RT-Notes/">
     <img src="assets/rt-notes-preview.gif" width="820" alt="RT Notes – app tour">
   </a>
   <br>
-  <sub>▶ App tour, 47 seconds. Click to open the full HD video (<a href="assets/rt-notes-promo.mp4">MP4, 1080p</a>).</sub>
+  <b><a href="https://brijeshch8482.github.io/RT-Notes/">▶ Watch the full app tour in HD (47 seconds)</a></b>
 </p>
 
 ## Screenshots
