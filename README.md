@@ -51,6 +51,16 @@ all in one simple app. Text recognition, translation and handwriting run **on th
 
 > **Version 5.0** is a complete rebuild. It has a new design, a new icon, tablet layouts and many new tools, including a PDF reader and editor, offline translation, handwriting recognition, a QR scanner and home-screen widgets.
 
+## Video
+
+<p align="center">
+  <a href="assets/rt-notes-promo.mp4">
+    <img src="assets/rt-notes-preview.gif" width="820" alt="RT Notes – app tour">
+  </a>
+  <br>
+  <sub>▶ App tour, 47 seconds. Click to open the full HD video (<a href="assets/rt-notes-promo.mp4">MP4, 1080p</a>).</sub>
+</p>
+
 ## Screenshots
 
 <p align="center">
